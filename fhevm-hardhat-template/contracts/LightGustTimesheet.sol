@@ -142,6 +142,12 @@ contract LightGustTimesheet is ZamaEthereumConfig {
 
     // ============ Project Management ============
 
+    /**
+     * @notice Creates a new project with encrypted cost tracking
+     * @param name Project name
+     * @param budget Project budget in cents (USD)
+     * @return projectId The unique identifier for the created project
+     */
     function createProject(
         string memory name,
         uint256 budget
