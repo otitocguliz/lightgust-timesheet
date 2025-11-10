@@ -16,6 +16,11 @@ export default function Header() {
     { name: 'Authorizations', href: '/authorizations', icon: '🔐' },
   ];
 
+  /**
+   * Check if a navigation link is currently active
+   * @param href The href path to check
+   * @returns true if the path matches the current route
+   */
   const isActive = (href: string) => {
     if (href === '/') return pathname === '/';
     return pathname.startsWith(href);
