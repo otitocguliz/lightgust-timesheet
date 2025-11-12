@@ -15,7 +15,10 @@ export function useWallet() {
   const [chainId, setChainId] = useState<number>();
   const [loading, setLoading] = useState(false);
 
-  // Silent restore on page load
+  /**
+   * Silently restore wallet connection on page load
+   * Uses eth_accounts to avoid prompting user
+   */
   const restore = useCallback(async () => {
     try {
       if (typeof window === 'undefined') return;
