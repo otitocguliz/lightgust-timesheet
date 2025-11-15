@@ -69,6 +69,11 @@ async function tryFetchFHEVMHardhatNodeRelayerMetadata(
   }
 }
 
+/**
+ * Get chain ID from provider or RPC URL
+ * @param providerOrUrl Provider instance or RPC URL string
+ * @returns Chain ID as number
+ */
 async function getChainId(providerOrUrl: ethers.Eip1193Provider | string): Promise<number> {
   if (typeof providerOrUrl === 'string') {
     const provider = new ethers.JsonRpcProvider(providerOrUrl);
