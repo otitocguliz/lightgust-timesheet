@@ -9,9 +9,10 @@ describe("LightGustTimesheet", function () {
   let worker: any;
   let cfo: any;
 
+  // Test constants
   const PROJECT_NAME = "Frontend Development";
   const BUDGET = ethers.parseUnits("10000", 0); // 10000 USD in cents
-  const THRESHOLD = 90;
+  const THRESHOLD = 90; // Alert threshold percentage
 
   beforeEach(async function () {
     [owner, projectManager, worker, cfo] = await ethers.getSigners();
